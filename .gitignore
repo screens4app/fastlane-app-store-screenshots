@@ -1,0 +1,9 @@
+out/
+DerivedData/
+xcuserdata/
+.DS_Store
+
+# App Store Connect API keys never belong here
+*.p8
+*key*.json
+.env*
